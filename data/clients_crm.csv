@@ -1,0 +1,46 @@
+client_id,email,nom,segment,date_creation
+CRM-0001,sami.durand1@exemple.test,Sami Durand,VIP,2025-09-27
+CRM-0002,paul.durand2@exemple.test,Paul Durand,VIP,2025-03-22
+CRM-0003,iris.roux3@exemple.test,Iris Roux,Standard,2025-04-15
+CRM-0004,leo.moreau4@exemple.test,Leo Moreau,Standard,2025-08-22
+CRM-0005,nina.simon5@exemple.test,Nina Simon,VIP,2025-02-26
+CRM-0006,emma.simon6@exemple.test,Emma Simon,Standard,2025-07-18
+CRM-0007,lina.robert7@exemple.test,Lina Robert,Premium,2025-06-07
+CRM-0008,leo.laurent8@exemple.test,Leo Laurent,Standard,2025-04-29
+CRM-0009,nina.robert9@exemple.test,Nina Robert,VIP,2025-08-30
+CRM-0010,noah.garcia10@exemple.test,Noah Garcia,Standard,2025-01-03
+CRM-0011,tom.laurent11@exemple.test,Tom Laurent,VIP,2025-02-25
+CRM-0012,jade.leroy12@exemple.test,Jade Leroy,Premium,2025-06-13
+CRM-0013,rose.bernard13@exemple.test,Rose Bernard,Premium,2025-02-12
+CRM-0014,lina.laurent14@exemple.test,Lina Laurent,VIP,2025-06-12
+CRM-0015,sami.michel15@exemple.test,Sami Michel,VIP,2025-07-04
+CRM-0016,sarah.roux16@exemple.test,Sarah Roux,Standard,2025-03-22
+CRM-0017,rose.bernard17@exemple.test,Rose Bernard,Standard,2025-01-20
+CRM-0018,lea.michel18@exemple.test,Lea Michel,VIP,2025-02-05
+CRM-0019,hugo.leroy19@exemple.test,Hugo Leroy,Standard,2025-01-31
+CRM-0020,nina.richard20@exemple.test,Nina Richard,Premium,2025-01-16
+CRM-0021,alice.laurent21@exemple.test,Alice Laurent,Standard,2025-05-22
+CRM-0022,lina.martin22@exemple.test,Lina Martin,VIP,2025-09-07
+CRM-0023,rose.robert23@exemple.test,Rose Robert,VIP,2025-07-28
+CRM-0024,noah.garcia24@exemple.test,Noah Garcia,Standard,2025-01-23
+CRM-0025,louis.david25@exemple.test,Louis David,Premium,2025-06-02
+CRM-0026,paul.leroy26@exemple.test,Paul Leroy,Standard,2025-10-22
+CRM-0027,leo.simon27@exemple.test,Leo Simon,Standard,2025-05-07
+CRM-0028,sami.moreau28@exemple.test,Sami Moreau,VIP,2025-06-23
+CRM-0029,iris.richard29@exemple.test,Iris Richard,Standard,2025-08-08
+CRM-0030,lea.david30@exemple.test,Lea David,Standard,2025-07-08
+CRM-0031,iris.roux31@exemple.test,Iris Roux,Standard,2025-09-08
+CRM-0032,sami.michel32@exemple.test,Sami Michel,Premium,2025-02-07
+CRM-0033,sarah.david33@exemple.test,Sarah David,Premium,2025-10-02
+CRM-0034,leo.garcia34@exemple.test,Leo Garcia,VIP,2025-04-13
+CRM-0035,emma.robert35@exemple.test,Emma Robert,VIP,2025-06-23
+CRM-0036,louis.garcia36@exemple.test,Louis Garcia,Standard,2025-05-26
+CRM-0037,jade.simon37@exemple.test,Jade Simon,VIP,2025-06-23
+CRM-0038,sarah.david38@exemple.test,Sarah David,Standard,2025-09-21
+CRM-0039,ines.richard39@exemple.test,Ines Richard,Premium,2025-08-31
+CRM-0040,louis.robert40@exemple.test,Louis Robert,Standard,2025-09-19
+CRM-0900, IRIS.ROUX3@EXEMPLE.TEST ,IRIS ROUX,Standard,2025-04-15
+CRM-0901,LINA.ROBERT7@EXEMPLE.TEST,LINA ROBERT,Premium,2025-06-07
+CRM-0902, JADE.LEROY12@EXEMPLE.TEST ,JADE LEROY,Premium,2025-06-13
+CRM-0903,HUGO.LEROY19@EXEMPLE.TEST,HUGO LEROY,Standard,2025-01-31
+CRM-0904, SAMI.MOREAU28@EXEMPLE.TEST ,SAMI MOREAU,VIP,2025-06-23

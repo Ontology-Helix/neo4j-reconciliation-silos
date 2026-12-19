@@ -10,3 +10,14 @@ Démonstrateur de formation : réconcilier trois silos (CRM, ERP, service après
 
 1. Copier `.env.example` en `.env` et renseigner le mot de passe de l'instance Neo4j locale.
 2. Le fichier `.env` n'est jamais versionné.
+
+## Contenu
+
+| Chemin | Rôle |
+|---|---|
+| `data/clients_crm.csv`, `data/ventes_erp.csv`, `data/tickets_sav.csv` | Les 3 silos fictifs (45, 123 et 54 lignes) |
+| `data/ANOMALIES.md` | Les 8 anomalies volontaires et le contrôle qui retrouve chacune |
+| `data/generer_csv.py` | Régénère les CSV à l'identique (graine fixe) |
+| `cypher/01_contraintes.cypher` | Contraintes d'unicité, posées avant tout chargement |
+| `cypher/02_chargement.cypher` | `LOAD CSV`, puis `MERGE` sur l'email normalisé, avec la provenance de chaque fait |
+| `cypher/03_controles.cypher` | 6 contrôles de qualité, puis un plan `PROFILE` |
