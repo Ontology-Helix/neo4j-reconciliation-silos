@@ -1,0 +1,5 @@
+produit_id,nom,prix_eur,categorie,fournisseur_id
+PRO-1,Chaussure Running Pro,145,Sport & Running,FOU-1
+PRO-2,Montre GPS Sport,290,Électronique Connectée,FOU-2
+PRO-3,Sac Trail Ultra,85,Équipement Outdoor,FOU-1
+PRO-4,Casque Audio Pro,199,Audio,FOU-3

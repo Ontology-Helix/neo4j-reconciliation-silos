@@ -21,3 +21,4 @@ Démonstrateur de formation : réconcilier trois silos (CRM, ERP, service après
 | `cypher/01_contraintes.cypher` | Contraintes d'unicité, posées avant tout chargement |
 | `cypher/02_chargement.cypher` | `LOAD CSV`, puis `MERGE` sur l'email normalisé, avec la provenance de chaque fait |
 | `cypher/03_controles.cypher` | 6 contrôles de qualité, puis un plan `PROFILE` |
+| `ecommerce-recommandations/` | Module E-commerce : recommandations de produits (co-achat, clients semblables, offres par niveau et canal, prix remisé) ; voir son `README.md` |

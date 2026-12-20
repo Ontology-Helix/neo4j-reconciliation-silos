@@ -1,0 +1,5 @@
+client_id,nom,statut,niveau_id
+CLI-001,Marie Dupont,VIP,NIV-4
+CLI-002,Lucas Bernard,Standard,NIV-2
+CLI-003,Sophie Martin,Premium,NIV-3
+CLI-004,David Moreau,Standard,NIV-1
