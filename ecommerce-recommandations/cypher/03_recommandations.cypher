@@ -36,8 +36,8 @@ RETURN c.nom AS client, c.statut AS statut, v.libelle AS niveau, n.libelle AS ca
 // 3 bis. Matrice complète client x canal x offre applicable (vide = aucune offre).
 MATCH (c:Client)-[:A_NIVEAU]->(v:NiveauFidelite), (n:Canal)
 OPTIONAL MATCH (o:Offre)-[:RESERVEE_AU_NIVEAU]->(v) WHERE (o)-[:VALABLE_SUR_CANAL]->(n)
-RETURN c.nom AS client, v.libelle AS niveau, n.libelle AS canal, collect(o.libelle) AS offres
-ORDER BY v.rang DESC, client, canal;
+RETURN c.nom AS client, v.libelle AS niveau, v.rang AS rang, n.libelle AS canal, collect(o.libelle) AS offres
+ORDER BY rang DESC, client, canal;
 
 // 4. Prix après remise -15 % (offre « Fidélité Hiver -15% »), arrondi au centime, déterministe.
 MATCH (o:Offre {libelle:'Fidélité Hiver -15%'})
